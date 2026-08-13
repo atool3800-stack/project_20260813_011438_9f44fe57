@@ -1,0 +1,267 @@
+{
+  "quarter": "Q2 2026",
+  "period": "2026-04-01 to 2026-06-30",
+  "data_sources": {
+    "dataset_file": "data/eu-ux-q2.json",
+    "dataset_records": 12000,
+    "github_issues_fetched": 333,
+    "issues_file": "analysis_output/fetched_issues.json"
+  },
+  "filter_criteria": {
+    "time_range": "2026-04-01 to 2026-06-30 (Q2 2026)",
+    "geo_labels": [
+      "UK",
+      "FR",
+      "DE"
+    ],
+    "keywords": [
+      "ux",
+      "usability",
+      "interface",
+      "navigation",
+      "accessibility"
+    ]
+  },
+  "total_records_processed": 12000,
+  "by_country": {
+    "UK": 4876,
+    "DE": 3538,
+    "FR": 3586
+  },
+  "overall_avg_satisfaction": 3.13,
+  "overall_avg_nps": 6.39,
+  "nps": -31.0,
+  "satisfied_pct": 32.5,
+  "dissatisfied_pct": 22.4,
+  "issue_type_distribution": [
+    {
+      "issue_type": "Bug/Defect",
+      "count": 3437,
+      "percentage": 28.6
+    },
+    {
+      "issue_type": "Usability",
+      "count": 2869,
+      "percentage": 23.9
+    },
+    {
+      "issue_type": "Performance",
+      "count": 2325,
+      "percentage": 19.4
+    },
+    {
+      "issue_type": "Feature Request",
+      "count": 1664,
+      "percentage": 13.9
+    },
+    {
+      "issue_type": "Billing/Pricing",
+      "count": 518,
+      "percentage": 4.3
+    },
+    {
+      "issue_type": "Content",
+      "count": 356,
+      "percentage": 3.0
+    },
+    {
+      "issue_type": "Accessibility",
+      "count": 261,
+      "percentage": 2.2
+    },
+    {
+      "issue_type": "Sync/Data",
+      "count": 242,
+      "percentage": 2.0
+    },
+    {
+      "issue_type": "Onboarding",
+      "count": 201,
+      "percentage": 1.7
+    },
+    {
+      "issue_type": "Customer Support",
+      "count": 127,
+      "percentage": 1.1
+    }
+  ],
+  "severity_distribution": [
+    {
+      "severity": "medium",
+      "count": 4773,
+      "percentage": 39.8
+    },
+    {
+      "severity": "high",
+      "count": 3058,
+      "percentage": 25.5
+    },
+    {
+      "severity": "low",
+      "count": 2958,
+      "percentage": 24.6
+    },
+    {
+      "severity": "critical",
+      "count": 1211,
+      "percentage": 10.1
+    }
+  ],
+  "top_pain_points": [
+    {
+      "pain_point": "Broken links / buttons",
+      "count": 707,
+      "percentage": 5.9
+    },
+    {
+      "pain_point": "Data loss on save",
+      "count": 697,
+      "percentage": 5.8
+    },
+    {
+      "pain_point": "Missing error messages",
+      "count": 690,
+      "percentage": 5.8
+    },
+    {
+      "pain_point": "App crashes / freezes",
+      "count": 675,
+      "percentage": 5.6
+    },
+    {
+      "pain_point": "Login / auth errors",
+      "count": 668,
+      "percentage": 5.6
+    },
+    {
+      "pain_point": "Cluttered layout",
+      "count": 605,
+      "percentage": 5.0
+    },
+    {
+      "pain_point": "Hard to find settings",
+      "count": 604,
+      "percentage": 5.0
+    },
+    {
+      "pain_point": "Complicated workflow",
+      "count": 571,
+      "percentage": 4.8
+    },
+    {
+      "pain_point": "Confusing navigation",
+      "count": 546,
+      "percentage": 4.5
+    },
+    {
+      "pain_point": "Unclear button labels",
+      "count": 543,
+      "percentage": 4.5
+    }
+  ],
+  "top_feature_requests": [
+    {
+      "feature_request": "Offline mode",
+      "count": 243
+    },
+    {
+      "feature_request": "Two-factor authentication",
+      "count": 209
+    },
+    {
+      "feature_request": "Bulk actions",
+      "count": 209
+    },
+    {
+      "feature_request": "Custom themes",
+      "count": 209
+    },
+    {
+      "feature_request": "Data export (CSV)",
+      "count": 208
+    },
+    {
+      "feature_request": "Dark mode",
+      "count": 204
+    },
+    {
+      "feature_request": "Desktop widget",
+      "count": 203
+    },
+    {
+      "feature_request": "Advanced search",
+      "count": 179
+    },
+    {
+      "feature_request": "Full screen reader support",
+      "count": 47
+    },
+    {
+      "feature_request": "Larger text options",
+      "count": 43
+    }
+  ],
+  "satisfaction_by_country": [
+    {
+      "country": "UK",
+      "count": 4876,
+      "avg_satisfaction": 3.12
+    },
+    {
+      "country": "FR",
+      "count": 3586,
+      "avg_satisfaction": 3.14
+    },
+    {
+      "country": "DE",
+      "count": 3538,
+      "avg_satisfaction": 3.14
+    }
+  ],
+  "satisfaction_trend_monthly": [
+    {
+      "month": "2026-04",
+      "avg_satisfaction": 3.14,
+      "count": 3973
+    },
+    {
+      "month": "2026-05",
+      "avg_satisfaction": 3.11,
+      "count": 4124
+    },
+    {
+      "month": "2026-06",
+      "avg_satisfaction": 3.14,
+      "count": 3903
+    }
+  ],
+  "satisfaction_by_platform": [
+    {
+      "platform": "Android App",
+      "avg_satisfaction": 3.14,
+      "count": 3535
+    },
+    {
+      "platform": "Web",
+      "avg_satisfaction": 3.13,
+      "count": 2949
+    },
+    {
+      "platform": "Mobile Web",
+      "avg_satisfaction": 3.13,
+      "count": 1848
+    },
+    {
+      "platform": "iOS App",
+      "avg_satisfaction": 3.11,
+      "count": 3668
+    }
+  ],
+  "keyword_mentions": {
+    "usability": 2336,
+    "navigation": 4294,
+    "accessibility": 1818,
+    "interface": 4241,
+    "ux": 2597
+  }
+}
