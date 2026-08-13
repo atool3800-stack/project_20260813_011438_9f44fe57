@@ -1,0 +1,108 @@
+{
+  "dataset": "eu-ux-q2",
+  "quarter": "Q2 2026",
+  "period": "2026-04-01 to 2026-06-30",
+  "description": "User experience feedback records for a European (UK, France, Germany) technology & internet company for Q2 2026. Collected from in-app surveys, app store reviews, support tickets, NPS surveys, social media and email channels. Records are geo-tagged with UK / FR / DE labels and keyword-tagged (UX, usability, interface, navigation, accessibility).",
+  "countries": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "channels": [
+    "In-app survey",
+    "App Store review",
+    "Google Play review",
+    "Support ticket",
+    "NPS survey",
+    "Social media",
+    "Email"
+  ],
+  "fields": [
+    {
+      "name": "feedback_id",
+      "type": "string",
+      "description": "Unique feedback record identifier"
+    },
+    {
+      "name": "timestamp",
+      "type": "datetime",
+      "description": "Feedback timestamp (local time, YYYY-MM-DD HH:MM:SS)"
+    },
+    {
+      "name": "country",
+      "type": "string",
+      "description": "Country: UK / FR / DE"
+    },
+    {
+      "name": "geo_label",
+      "type": "string",
+      "description": "Geographic label: UK / FR / DE"
+    },
+    {
+      "name": "city",
+      "type": "string",
+      "description": "User city"
+    },
+    {
+      "name": "platform",
+      "type": "string",
+      "description": "Platform: iOS App / Android App / Web / Mobile Web"
+    },
+    {
+      "name": "channel",
+      "type": "string",
+      "description": "Collection channel"
+    },
+    {
+      "name": "user_segment",
+      "type": "string",
+      "description": "User segment: Free / Premium / Business"
+    },
+    {
+      "name": "satisfaction_score",
+      "type": "number",
+      "description": "Satisfaction rating (1 = very dissatisfied, 5 = very satisfied)"
+    },
+    {
+      "name": "nps_score",
+      "type": "number",
+      "description": "Net Promoter Score rating (0-10)"
+    },
+    {
+      "name": "issue_type",
+      "type": "string",
+      "description": "Issue category: Bug/Defect, Usability, Performance, Feature Request, Billing/Pricing, Content, Accessibility, Sync/Data, Onboarding, Customer Support"
+    },
+    {
+      "name": "pain_point",
+      "type": "string",
+      "description": "Primary pain point category mentioned by the user"
+    },
+    {
+      "name": "feature_request",
+      "type": "string",
+      "description": "Feature requested by the user (empty if none)"
+    },
+    {
+      "name": "severity",
+      "type": "string",
+      "description": "Severity: critical / high / medium / low"
+    },
+    {
+      "name": "feedback_text",
+      "type": "string",
+      "description": "Free-text feedback from the user"
+    },
+    {
+      "name": "app_version",
+      "type": "string",
+      "description": "App / product version at the time of feedback"
+    }
+  ],
+  "files": {
+    "csv": "data/eu-ux-q2.csv",
+    "json": "data/eu-ux-q2.json",
+    "dictionary": "data/data_dictionary.json"
+  },
+  "notes": "Dataset contains 12,000 feedback records covering Q2 2026. A subset of records is additionally represented as GitHub Issues (geo labels UK/FR/DE and UX keyword labels) and is fetched through the GitHub REST API with per_page/page pagination by scripts/fetch_issues.py. Aggregation is performed by scripts/analyze_eu_ux.py and results are synced to README.md."
+}
